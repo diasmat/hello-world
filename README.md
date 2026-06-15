@@ -2,7 +2,7 @@
 
 A simple Python project to practice Git and GitHub workflows.
 
-## Requiriments
+## Requirements
 
 - Python 3.8+
 
@@ -14,6 +14,6 @@ Run the script:
 python hello.py
 ```
 
-## Licence
+## License
 
 MIT
